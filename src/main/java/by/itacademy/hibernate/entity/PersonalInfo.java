@@ -27,4 +27,6 @@ public class PersonalInfo implements Serializable {
     @Convert(converter = BirthdayConvertor.class)
     @Column(name = "birth_date")
     private Birthday birthDate;
+
+
 }
